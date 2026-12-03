@@ -3,3 +3,5 @@ En este proyecto comenzaremos con la introducion a utilizar  git y github en lin
 
 #Actualizacion
 En el dia de hoy actualizamos nuestro proyecto con nuevos cambios.
+#Vinculacion
+He vinculado mi proyecto local con github.
